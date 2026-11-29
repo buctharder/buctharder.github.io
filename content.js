@@ -1498,6 +1498,7 @@ window.CV_PUBLICATIONS = [
   {
     "id": "sensors",
     "workId": "sensors",
+    "scieAccession": "WOS:001935783700032",
     "year": 2026,
     "category": "research",
     "roleKey": "correspondingAuthor"

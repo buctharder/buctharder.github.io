@@ -197,9 +197,15 @@ function renderTextbooks() {
   $('textbook-list').innerHTML=data().textbooks.map(book=>`<article class="textbook-card" data-textbook="${esc(book.id)}"><button type="button" class="textbook-cover image-button" data-image="${esc(book.image)}" data-caption-key="${esc(book.captionKey)}" aria-label="${esc(t('enlarge')+t(book.captionKey))}"><img src="${esc(book.image)}" width="519" height="741" alt="${esc(t(book.captionKey))}" loading="lazy"><span class="figure-enlarge" aria-hidden="true">↗</span></button><div class="textbook-copy"><span class="textbook-role">${esc(book.role)}</span><h4>${esc(book.title)}</h4><p class="textbook-publisher">${esc(t('textbookPublisher'))}</p><p class="textbook-description">${esc(book.description)}</p><p class="textbook-isbn">ISBN ${esc(book.isbn)}</p><a class="textbook-source" href="${esc(book.url)}" target="_blank" rel="noopener">${esc(t('textbookSource'))} ↗</a></div></article>`).join('');
 }
 
+function scieLink(paper) {
+  if (!paper?.scieAccession) return '';
+  const accession = esc(paper.scieAccession);
+  return `<a href="https://www.webofscience.com/wos/woscc/full-record/${accession}" target="_blank" rel="noopener">SCIE · ${accession}</a>`;
+}
+
 function publicationMeta(paper, compact=false) {
   const category = t(paper.category==='patent'?'publicationsPatents':paper.category==='education'?'publicationsEducation':'publicationsResearch');
-  return `<div class="publication-meta"><span>${esc(paper.yearLabel||paper.year)}</span><span class="status ${paper.status==='accepted'?'accepted':''}">${esc(t(paper.status))}</span>${paper.roleKey?`<strong class="publication-role">${isCorresponding(paper)?'<span aria-hidden="true">*</span> ':''}${esc(t(paper.roleKey))}</strong>`:''}${compact?'':`<span>${esc(category)}</span>`}${paper.doi?`<a href="https://doi.org/${esc(paper.doi)}" target="_blank" rel="noopener">DOI: ${esc(paper.doi)}</a>`:''}${paper.workId&&!compact?`<button type="button" data-work="${esc(paper.workId)}">${esc(t('viewResearch'))} ↗</button>`:''}</div>`;
+  return `<div class="publication-meta"><span>${esc(paper.yearLabel||paper.year)}</span><span class="status ${paper.status==='accepted'?'accepted':''}">${esc(t(paper.status))}</span>${paper.roleKey?`<strong class="publication-role">${isCorresponding(paper)?'<span aria-hidden="true">*</span> ':''}${esc(t(paper.roleKey))}</strong>`:''}${compact?'':`<span>${esc(category)}</span>`}${paper.doi?`<a href="https://doi.org/${esc(paper.doi)}" target="_blank" rel="noopener">DOI: ${esc(paper.doi)}</a>`:''}${scieLink(paper)}${paper.workId&&!compact?`<button type="button" data-work="${esc(paper.workId)}">${esc(t('viewResearch'))} ↗</button>`:''}</div>`;
 }
 
 function publicationItem(paper) {
@@ -282,7 +288,7 @@ function openWork(id) {
   const work=workById(id);
   if (!work) return;
   state.modal={type:'work',id};
-  showDetail(`<div class="dialog-meta"><span class="status ${esc(work.statusClass)}">${esc(work.status)}</span><span>${esc(work.role)}</span><span>${esc(work.venue)} · ${esc(work.year)}</span></div><h2 id="dialog-title">${esc(work.name)} · ${esc(work.subtitle)}</h2><p class="paper-title">${esc(work.title)}</p>${work.image?`<figure>${imageViewport(work.image,work.caption,'eager')}<figcaption>${esc(work.caption)}</figcaption></figure>`:''}<div class="detail-sections"><div><h3>${esc(t('problem'))}</h3><p>${esc(work.problem)}</p></div><div><h3>${esc(t('method'))}</h3><p>${esc(work.method)}</p></div><div><h3>${esc(t('evidence'))}</h3><p>${esc(work.evidence)}</p></div></div><div class="citation-area"><p class="citation" lang="${citationLanguage(work.citation)}">${markName(work.citation)}</p><div class="citation-actions"><button type="button" data-copy="${esc(work.id)}">${esc(t('copy'))}</button>${work.doi?`<a href="https://doi.org/${esc(work.doi)}" target="_blank" rel="noopener">${esc(t('viewDoi'))}</a>`:''}</div></div>`);
+  showDetail(`<div class="dialog-meta"><span class="status ${esc(work.statusClass)}">${esc(work.status)}</span><span>${esc(work.role)}</span><span>${esc(work.venue)} · ${esc(work.year)}</span></div><h2 id="dialog-title">${esc(work.name)} · ${esc(work.subtitle)}</h2><p class="paper-title">${esc(work.title)}</p>${work.image?`<figure>${imageViewport(work.image,work.caption,'eager')}<figcaption>${esc(work.caption)}</figcaption></figure>`:''}<div class="detail-sections"><div><h3>${esc(t('problem'))}</h3><p>${esc(work.problem)}</p></div><div><h3>${esc(t('method'))}</h3><p>${esc(work.method)}</p></div><div><h3>${esc(t('evidence'))}</h3><p>${esc(work.evidence)}</p></div></div><div class="citation-area"><p class="citation" lang="${citationLanguage(work.citation)}">${markName(work.citation)}</p><div class="citation-actions"><button type="button" data-copy="${esc(work.id)}">${esc(t('copy'))}</button>${work.doi?`<a href="https://doi.org/${esc(work.doi)}" target="_blank" rel="noopener">${esc(t('viewDoi'))}</a>`:''}${scieLink(publications.find(paper => paper.workId === work.id))}</div></div>`);
 }
 
 function imageCaption(image) {
