@@ -101,7 +101,7 @@ window.CV_CONTENT = {
         "name": "HTP-Net",
         "subtitle": "工业故障诊断",
         "venue": "IEEE Sensors Journal",
-        "year": "2026 · 10月6日在线发表",
+        "year": "2026 · 11月15日刊发",
         "status": "已发表",
         "statusClass": "",
         "role": "通讯作者",
@@ -111,7 +111,7 @@ window.CV_CONTENT = {
         "problem": "工业过程中的非线性动态、反馈控制和变量耦合，会使不同故障呈现相似的时序响应。",
         "method": "利用多尺度卷积、BiGRU和时序注意力提取特征，映射至Poincaré球，以样本与可学习类别原型的双曲测地距离分类。",
         "evidence": "在Tennessee Eastman过程的两组所选故障上进行五个随机种子的对比与消融实验，检验时序建模和双曲原型分类的贡献。",
-        "citation": "HE Y L, LI J Y, ZHU Q X, JIANG Z Y. Novel Hyperbolic Temporal Prototype Network for Industrial Fault Diagnosis[J]. IEEE Sensors Journal, 2026, Early Access. DOI: 10.1109/JSEN.2026.3737913.",
+        "citation": "HE Y L, LI J Y, ZHU Q X, JIANG Z Y. Novel Hyperbolic Temporal Prototype Network for Industrial Fault Diagnosis[J]. IEEE Sensors Journal, 2026, 26(22): 34550–34557. DOI: 10.1109/JSEN.2026.3737913.",
         "doi": "10.1109/JSEN.2026.3737913",
         "caption": "HTP-Net总体结构"
       },
@@ -324,7 +324,7 @@ window.CV_CONTENT = {
       "2026": {
         "title": "图学习、工业智能与学习诊断取得进展",
         "period": "2026",
-        "body": "获北京化工大学教学名师奖。主持北京市自然科学基金及校级教改项目，围绕大模型辅助学习的真实性诊断与认知修复开展研究；《数据结构》智慧课程获批。RT-GCN、CrossRay3D发表，HTP-Net在IEEE Sensors Journal在线发表。获批北京市高等教育学会面上课题及国际教育学院重点教改项目。",
+        "body": "获北京化工大学教学名师奖。主持北京市自然科学基金及校级教改项目，围绕大模型辅助学习的真实性诊断与认知修复开展研究；《数据结构》智慧课程获批。RT-GCN、CrossRay3D发表，HTP-Net刊载于IEEE Sensors Journal第26卷第22期。获批北京市高等教育学会面上课题及国际教育学院重点教改项目。",
         "label": "careerPresent"
       }
     },
@@ -844,7 +844,7 @@ window.CV_CONTENT = {
         "name": "HTP-Net",
         "subtitle": "Industrial fault diagnosis",
         "venue": "IEEE Sensors Journal",
-        "year": "2026 · Published online 6 October",
+        "year": "2026 · Published in the 15 November issue",
         "status": "Published",
         "statusClass": "",
         "role": "Corresponding author",
@@ -854,7 +854,7 @@ window.CV_CONTENT = {
         "problem": "Nonlinear dynamics, feedback control and coupled variables can produce similar temporal responses for different industrial faults.",
         "method": "Multiscale convolutions, BiGRU and temporal attention extract features, which are mapped to the Poincaré ball. Classification uses hyperbolic geodesic distances to learnable class prototypes.",
         "evidence": "Comparisons and ablations across five random seeds on two selected fault groups of the Tennessee Eastman process assess temporal modelling and hyperbolic prototype classification.",
-        "citation": "HE Y L, LI J Y, ZHU Q X, JIANG Z Y. Novel Hyperbolic Temporal Prototype Network for Industrial Fault Diagnosis[J]. IEEE Sensors Journal, 2026, Early Access. DOI: 10.1109/JSEN.2026.3737913.",
+        "citation": "HE Y L, LI J Y, ZHU Q X, JIANG Z Y. Novel Hyperbolic Temporal Prototype Network for Industrial Fault Diagnosis[J]. IEEE Sensors Journal, 2026, 26(22): 34550–34557. DOI: 10.1109/JSEN.2026.3737913.",
         "doi": "10.1109/JSEN.2026.3737913",
         "caption": "HTP-Net architecture"
       },
@@ -1067,7 +1067,7 @@ window.CV_CONTENT = {
       "2026": {
         "title": "Progress in graph learning, industrial AI and learning diagnosis",
         "period": "2026",
-        "body": "Received the BUCT Distinguished Teacher Award. Began leading a Beijing Natural Science Foundation project on authentic learning diagnosis and a BUCT teaching reform project on cognitive repair in programming courses. The Data Structures smart-course project was approved. RT-GCN and CrossRay3D were published; HTP-Net was published online in IEEE Sensors Journal. A Beijing Higher Education Association general project and a key teaching reform project at the BUCT School of International Education were approved.",
+        "body": "Received the BUCT Distinguished Teacher Award. Began leading a Beijing Natural Science Foundation project on authentic learning diagnosis and a BUCT teaching reform project on cognitive repair in programming courses. The Data Structures smart-course project was approved. RT-GCN and CrossRay3D were published; HTP-Net appeared in volume 26, issue 22 of IEEE Sensors Journal. A Beijing Higher Education Association general project and a key teaching reform project at the BUCT School of International Education were approved.",
         "label": "careerPresent"
       }
     },
