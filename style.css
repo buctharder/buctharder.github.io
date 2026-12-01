@@ -66,7 +66,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,su
 .profile{grid-column:2;grid-row:1/4;align-self:center;width:100%;max-width:400px;justify-self:end;min-width:0}
 .portrait-frame{position:relative;width:100%;display:block;padding:0;background:#e9eeec;border-radius:16px;box-shadow:0 18px 46px #17313a14;text-align:left;overflow:hidden;isolation:isolate}
 .portrait-media{display:block;position:relative;width:100%;aspect-ratio:4/5;overflow:hidden}
-.portrait-media img{position:absolute;inset:0;width:100%;height:100%;max-width:100%;object-fit:cover;object-position:50% 18%;transform:scale(1.08);transform-origin:50% 20%}
+.portrait-media img{position:absolute;inset:0;width:100%;height:100%;max-width:100%;object-fit:cover}
 .portrait-view{position:absolute;right:13px;bottom:13px;display:inline-flex;align-items:center;gap:15px;color:white;background:#102d43db;backdrop-filter:blur(7px);padding:7px 12px;border:1px solid #ffffff50;border-radius:5px;font-size:.66rem;line-height:1.7}
 .portrait-frame:hover .portrait-view{background:var(--teal)}
 .profile-note{display:grid;grid-template-columns:65px minmax(0,1fr);gap:15px;margin-top:20px;padding-top:15px;border-top:1px solid var(--line)}
@@ -210,6 +210,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,su
 .project-funding small{font-size:.7rem;font-weight:400;margin-left:7px}
 .project-role{display:flex;justify-content:space-between;flex-wrap:wrap;gap:9px;border-top:1px solid var(--line);margin-top:20px;padding-top:13px;font-size:.72rem;color:var(--muted)}
 /* Teaching and AI in education */
+.teaching-quote{margin:0 0 26px;padding:10px 0 10px 17px;border-inline-start:3px solid var(--teal);color:var(--navy);font-size:clamp(.98rem,2.2vw,1.18rem);line-height:1.65;font-weight:550}
 .teaching-question{display:flex;gap:24px;align-items:flex-start;margin-bottom:29px}
 .question-mark{font:4.8rem/1 var(--serif);color:#8eaeb0;flex:none}
 .teaching-question h3{font-size:1.36rem;font-weight:550;line-height:1.6}
@@ -371,6 +372,8 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,su
 .honor-list>div{display:grid;grid-template-columns:40px minmax(0,1fr);gap:16px;padding:15px 0;border-top:1px solid #cedad5}
 .honor-list time{font-size:.7rem;color:var(--teal);padding-top:2px;font-variant-numeric:tabular-nums}
 .honor-list p{font-size:.83rem;line-height:1.9}
+.honor-poster{display:inline-flex;align-items:center;gap:6px;min-height:32px;color:var(--teal);font-size:.75rem;text-align:left}
+.honor-poster:hover span:first-child{text-decoration:underline;text-underline-offset:.18em}
 .honor-list small{display:block;font-size:.71rem;line-height:1.8;color:var(--muted)}
 /* Contact */
 .contact-section{background:var(--navy);color:white}
@@ -532,7 +535,6 @@ html[lang=en] .timeline-detail h3{font-size:1.1rem}
   .profile{display:contents}
   .portrait-frame{grid-column:2;grid-row:2;align-self:center;border-radius:9px;box-shadow:0 8px 20px #17313a17}
   .portrait-media{aspect-ratio:4/5}
-  .portrait-media img{transform:scale(1.24);transform-origin:50% 19%}
   .portrait-view{right:6px;bottom:6px;gap:0;padding:3px 7px;font-size:.65rem}
   .portrait-view>span:first-child{display:none}
   .profile-note{grid-column:1/-1;grid-row:3;grid-template-columns:63px minmax(0,1fr);gap:13px;padding-top:13px;margin-top:22px}
