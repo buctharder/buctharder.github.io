@@ -95,7 +95,7 @@ function stepWork(step) {
   selectWork(ids[(ids.indexOf(state.work) + step + ids.length) % ids.length]);
 }
 
-function periodLayout(period, firstYear=2022, totalMonths=96, durationMonths=0) {
+function periodLayout(period, firstYear, totalMonths, durationMonths=0) {
   const dates = [...period.matchAll(/(\d{4})\.(\d{2})/g)].map(match => ({year:Number(match[1]),month:Number(match[2])}));
   if (dates.length === 1 && durationMonths > 0) {
     const startMonth = (dates[0].year-firstYear)*12 + dates[0].month-1;
@@ -112,14 +112,16 @@ function selectProject(index) {
   if (!project) return;
   state.project = index;
   all('[data-project]').forEach(button => button.setAttribute('aria-pressed', String(Number(button.dataset.project)===index)));
-  $('project-detail').innerHTML = `<span class="detail-no">PROJECT ${String(index+1).padStart(2,'0')} / 07</span><h3>${esc(project.name)}</h3><dl><div><dt>${esc(t('projectSource'))}</dt><dd>${esc(project.source)}</dd></div><div><dt>${esc(t('projectPeriod'))}</dt><dd>${esc(project.period)}</dd></div><div><dt>${esc(t('projectFunding'))}</dt><dd class="project-funding">${project.amount.toFixed(2)}<small>${esc(t('fundUnit'))}</small></dd></div></dl><div class="project-role"><span>${esc(t('principalInvestigator'))}</span>${project.done?`<span>${esc(t('completed'))}</span>`:''}</div>`;
+  const number = project.number ? `<div><dt>${esc(t('projectNumber'))}</dt><dd>${esc(project.number)}</dd></div>` : '';
+  const count = String(data().projects.length).padStart(2,'0');
+  $('project-detail').innerHTML = `<span class="detail-no">PROJECT ${String(index+1).padStart(2,'0')} / ${count}</span><h3>${esc(project.name)}</h3><dl><div><dt>${esc(t('projectSource'))}</dt><dd>${esc(project.source)}</dd></div>${number}<div><dt>${esc(t('projectPeriod'))}</dt><dd>${esc(project.period)}</dd></div><div><dt>${esc(t('projectFunding'))}</dt><dd class="project-funding">${project.amount.toFixed(2)}<small>${esc(t('fundUnit'))}</small></dd></div></dl><div class="project-role"><span>${esc(t('principalInvestigator'))}</span><span>${esc(t(project.status))}</span></div>`;
 }
 
 function renderProjects(filter) {
   state.filter = filter;
   const visible = data().projects.map((project,index)=>({...project,index})).filter(project => filter==='all' || project.type===filter);
   $('project-list').innerHTML = visible.map(project => {
-    const {start,duration} = periodLayout(project.period);
+    const {start,duration} = periodLayout(project.period,2016,168);
     return `<button type="button" class="project-row ${esc(project.type)}" data-project="${project.index}" aria-pressed="${project.index===state.project}" aria-controls="project-detail" aria-label="${esc(project.name + ' · ' + project.period + ' · ' + project.amount + ' ' + t('fundUnit'))}" title="${esc(project.name + ' · ' + project.period)}"><span class="project-short">${esc(project.shortName)}</span><span class="project-track" aria-hidden="true"><span class="project-bar" style="--start:${start.toFixed(4)}%;--duration:${duration.toFixed(4)}%"><span class="project-bar-end"></span></span></span><span class="project-row-amount">${project.amount.toFixed(2)}</span></button>`;
   }).join('');
   $('project-count').textContent = visible.length + t('projectCount');
@@ -205,7 +207,7 @@ function scieLink(paper) {
 
 function publicationMeta(paper, compact=false) {
   const category = t(paper.category==='patent'?'publicationsPatents':paper.category==='education'?'publicationsEducation':'publicationsResearch');
-  return `<div class="publication-meta"><span>${esc(paper.yearLabel||paper.year)}</span><span class="status ${paper.status==='accepted'?'accepted':''}">${esc(t(paper.status))}</span>${paper.roleKey?`<strong class="publication-role">${isCorresponding(paper)?'<span aria-hidden="true">*</span> ':''}${esc(t(paper.roleKey))}</strong>`:''}${compact?'':`<span>${esc(category)}</span>`}${paper.doi?`<a href="https://doi.org/${esc(paper.doi)}" target="_blank" rel="noopener">DOI: ${esc(paper.doi)}</a>`:''}${scieLink(paper)}${paper.workId&&!compact?`<button type="button" data-work="${esc(paper.workId)}">${esc(t('viewResearch'))} ↗</button>`:''}</div>`;
+  return `<div class="publication-meta"><span>${esc(paper.yearLabel||paper.year)}</span><span class="status ${['accepted','notice'].includes(paper.status)?'accepted':''}">${esc(t(paper.status))}</span>${paper.roleKey?`<strong class="publication-role">${isCorresponding(paper)?'<span aria-hidden="true">*</span> ':''}${esc(t(paper.roleKey))}</strong>`:''}${compact?'':`<span>${esc(category)}</span>`}${paper.doi?`<a href="https://doi.org/${esc(paper.doi)}" target="_blank" rel="noopener">DOI: ${esc(paper.doi)}</a>`:''}${scieLink(paper)}${paper.workId&&!compact?`<button type="button" data-work="${esc(paper.workId)}">${esc(t('viewResearch'))} ↗</button>`:''}</div>`;
 }
 
 function publicationItem(paper) {
@@ -226,7 +228,7 @@ function renderPublications() {
   const resolved=publications.map(resolvePublication);
   all('[data-library-published]').forEach(el=>el.textContent=resolved.filter(paper=>paper.status==='published').length);
   all('[data-library-accepted]').forEach(el=>el.textContent=resolved.filter(paper=>paper.status==='accepted').length);
-  all('[data-library-patents]').forEach(el=>el.textContent=patents.length);
+  all('[data-library-patents]').forEach(el=>el.textContent=patents.filter(patent=>patent.status==='granted').length);
   all('[data-publication-filter]').forEach(button=>{const active=button.dataset.publicationFilter===state.publicationFilter;button.classList.toggle('active',active);button.setAttribute('aria-pressed',String(active));});
 }
 
@@ -409,7 +411,12 @@ $('publication-year').addEventListener('change',event=>{state.publicationYear=ev
 $('publication-status').addEventListener('change',event=>{state.publicationStatus=event.target.value;renderPublications();});
 const years=[...new Set(libraryEntries.map(paper=>paper.year))].sort((a,b)=>b-a);
 $('publication-year').insertAdjacentHTML('beforeend',years.map(year=>`<option value="${year}">${year}</option>`).join(''));
-all('.chart-axis').forEach(axis=>{const ticks=all('span',axis);ticks.forEach((tick,index)=>tick.style.setProperty('--tick',(index/(ticks.length-1)*100)+'%'));});
+all('.chart-axis').forEach(axis=>{
+  const ticks=all('span',axis);
+  const start=Number(ticks[0].textContent);
+  const end=Number(ticks.at(-1).textContent);
+  ticks.forEach(tick=>tick.style.setProperty('--tick',((Number(tick.textContent)-start)/(end-start)*100)+'%'));
+});
 
 const menu=document.querySelector('.menu-toggle'),nav=$('navigation');
 function closeMenu(){nav.classList.remove('open');menu.setAttribute('aria-expanded','false');}

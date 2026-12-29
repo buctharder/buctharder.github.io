@@ -56,6 +56,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,su
 .hero h1{font:650 clamp(3.8rem,5.6vw,5rem)/1.1 var(--serif);letter-spacing:.025em}
 .hero h1 span{display:block;font:500 .72rem/1.7 var(--sans);letter-spacing:.25em;color:var(--teal);margin-top:12px}
 .identity{display:flex;align-items:center;flex-wrap:wrap;gap:12px;margin-top:19px;font-size:.92rem;color:var(--muted)}
+.identity span,.hero-credentials span{white-space:nowrap}
 .identity i{width:1px;height:13px;background:#bdcbce}
 .hero-honor{display:inline-block;font-size:.75rem;line-height:1.65;color:var(--wine);padding:3px 0;margin-top:9px;font-weight:550}
 .hero-content{grid-column:1;grid-row:3;align-self:start;min-width:0;padding-top:4px}
@@ -63,7 +64,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,su
 .hero-intro{font-size:.9rem;color:var(--muted);line-height:1.95;max-width:650px}
 .bio-toggle{display:none;color:var(--teal);font-size:.75rem;min-height:36px;text-decoration:underline;text-underline-offset:4px}
 .hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
-.profile{grid-column:2;grid-row:1/4;align-self:center;width:100%;max-width:288px;justify-self:end;min-width:0}
+.profile{grid-column:2;grid-row:1/4;align-self:center;width:100%;max-width:410px;justify-self:end;min-width:0}
 .portrait-frame{position:relative;width:100%;display:block;padding:0;background:#e9eeec;border-radius:16px;box-shadow:0 18px 46px #17313a14;text-align:left;overflow:hidden;isolation:isolate}
 .portrait-media{display:block;position:relative;width:100%;overflow:hidden}
 .portrait-media img{display:block;width:100%;height:auto}
@@ -184,6 +185,8 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,su
 .chart-axis span{position:absolute;left:var(--tick);transform:translateX(-50%)}
 .chart-axis span:first-child{transform:none}
 .chart-axis span:last-child{transform:translateX(-100%)}
+@media(max-width:760px){.project-chart .chart-axis span:nth-last-child(2){display:none}}
+@media(max-width:420px){.education-projects .chart-axis span:nth-child(2){display:none}}
 .project-row{display:grid;grid-template-columns:var(--label) minmax(0,1fr) var(--amount);gap:var(--column-gap);align-items:center;width:100%;min-height:52px;padding:8px var(--row-end) 8px 0;border-top:1px solid #d1ddda;text-align:left}
 .project-row:last-child{border-bottom:1px solid #d1ddda}
 .project-short{font-size:.74rem;line-height:1.75;min-width:0}
@@ -193,6 +196,8 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,su
 .project-bar{position:absolute;left:var(--start);width:var(--duration);top:6px;height:12px;border-radius:3px;background:#527289}
 .project-row.fund .project-bar{background:var(--teal)}
 .project-row.lab .project-bar{background:var(--gold)}
+.project-row.university .project-bar{background:var(--wine)}
+#projects .project-track{background-size:28.5714% 100%}
 .project-row[aria-pressed=true] .project-bar{outline:2px solid white;box-shadow:0 0 0 3px #317c7c2b}
 .project-bar-end{position:absolute;right:3px;top:3.5px;width:5px;height:5px;border-radius:50%;background:white}
 .project-row-amount{text-align:right;font-size:.75rem;font-variant-numeric:tabular-nums;white-space:nowrap}
@@ -522,7 +527,7 @@ html[lang=en] .timeline-detail h3{font-size:1.1rem}
   .header nav{top:68px;padding:14px 18px 18px;gap:8px 12px}
   .header nav a{font-size:.8rem}
   .menu-toggle{font-size:.75rem}
-  .hero{grid-template-columns:minmax(0,1fr) 144px;column-gap:20px;row-gap:0;padding-top:31px;padding-bottom:36px}
+  .hero{grid-template-columns:minmax(0,1fr) clamp(140px,38vw,220px);column-gap:18px;row-gap:0;padding-top:31px;padding-bottom:36px}
   .hero-affiliation{grid-column:1/-1;grid-row:1;margin-bottom:23px;font-size:.69rem}
   .hero-nameplate{grid-column:1;grid-row:2;align-self:center}
   .hero h1{font-size:clamp(2.5rem,10vw,3.05rem);line-height:1.12;letter-spacing:.01em}
@@ -531,7 +536,7 @@ html[lang=en] .timeline-detail h3{font-size:1.1rem}
   .identity i{height:11px}
   .hero-honor{font-size:.68rem;line-height:1.8;margin-top:6px}
   .profile{display:contents}
-  .portrait-frame{grid-column:2;grid-row:2;align-self:center;justify-self:end;max-width:124px;border-radius:9px;box-shadow:0 8px 20px #17313a17}
+  .portrait-frame{grid-column:2;grid-row:2;align-self:center;justify-self:end;max-width:100%;border-radius:9px;box-shadow:0 8px 20px #17313a17}
   .portrait-view{right:6px;bottom:6px;gap:0;padding:3px 7px;font-size:.65rem}
   .portrait-view>span:first-child{display:none}
   .profile-note{grid-column:1/-1;grid-row:3;grid-template-columns:63px minmax(0,1fr);gap:13px;padding-top:13px;margin-top:22px}
@@ -753,6 +758,7 @@ html[lang=en] .timeline-detail h3{font-size:1.1rem}
   .publication-empty{font-size:.78rem}
   html[lang=en] .hero h1{font-size:clamp(1.65rem,6.8vw,2.2rem);letter-spacing:-.035em;line-height:1.17}
   html[lang=en] .hero h1 span{font-size:.81rem;letter-spacing:.13em;margin-top:10px}
+  html[lang=zh-CN] .identity{font-size:.72rem}
   html[lang=en] .identity{font-size:.72rem;gap:2px 8px;margin-top:12px}
   html[lang=en] .identity i{display:none}
   html[lang=en] .hero-honor{font-size:.63rem;line-height:1.8}
@@ -769,7 +775,7 @@ html[lang=en] .timeline-detail h3{font-size:1.1rem}
 }
 @media(max-width:360px){
   .wrap{width:calc(100% - 28px)}
-  .hero{grid-template-columns:minmax(0,1fr) 124px;column-gap:14px}
+  .hero{grid-template-columns:minmax(0,1fr) 126px;column-gap:14px}
   .hero h1{font-size:2.4rem}
   .hero h1 span{font-size:.55rem;letter-spacing:.1em}
   .identity{font-size:.72rem;gap:5px 7px;margin-top:12px}

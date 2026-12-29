@@ -25,7 +25,7 @@ window.CV_CONTENT = {
       "agents": {
         "number": "02",
         "title": "大模型与智能体",
-        "body": "面向专业领域的复杂任务，研究大模型知识增强、任务规划与工具调用。通过规划、工具执行和反思智能体的协作，改进多步推理与工具使用。",
+        "body": "研究大模型如何在长对话中保留时间线索，以及如何利用化工领域知识规划任务、协调多个工具。CoReaAgents通过规划、执行和反思智能体协作完成多步推理。",
         "tags": [
           "知识增强与RAG",
           "多智能体协作",
@@ -197,8 +197,9 @@ window.CV_CONTENT = {
         "period": "2026.07—2029.06",
         "amount": 30,
         "type": "fund",
-        "done": false,
-        "shortName": "学习真实性诊断"
+        "shortName": "学习真实性诊断",
+        "number": "L2611055",
+        "status": "ongoing"
       },
       {
         "name": "特定领域大数据工程模块及模型研制",
@@ -206,8 +207,8 @@ window.CV_CONTENT = {
         "period": "2023.01—2026.12",
         "amount": 201.5,
         "type": "commission",
-        "done": false,
-        "shortName": "领域大数据工程"
+        "shortName": "领域大数据工程",
+        "status": "ongoing"
       },
       {
         "name": "面向化工领域专业知识的大模型知识增强与复杂任务工具调用算法研发",
@@ -215,8 +216,8 @@ window.CV_CONTENT = {
         "period": "2026.09—2027.02",
         "amount": 78.45,
         "type": "commission",
-        "done": false,
-        "shortName": "化工知识增强与工具调用"
+        "shortName": "化工知识增强与工具调用",
+        "status": "ongoing"
       },
       {
         "name": "典型场景验证数据采集与处理",
@@ -224,8 +225,8 @@ window.CV_CONTENT = {
         "period": "2025.12—2027.12",
         "amount": 93.5,
         "type": "commission",
-        "done": false,
-        "shortName": "场景验证数据处理"
+        "shortName": "场景验证数据处理",
+        "status": "ongoing"
       },
       {
         "name": "海洋环境要素可视化及数据预处理技术服务",
@@ -233,8 +234,8 @@ window.CV_CONTENT = {
         "period": "2024.09—2026.09",
         "amount": 80,
         "type": "commission",
-        "done": false,
-        "shortName": "海洋环境数据处理"
+        "shortName": "海洋环境数据处理",
+        "status": "underReview"
       },
       {
         "name": "能源网络的关键节点识别与分析",
@@ -242,8 +243,8 @@ window.CV_CONTENT = {
         "period": "2024.08—2025.08",
         "amount": 30,
         "type": "lab",
-        "done": true,
-        "shortName": "能源网络关键节点"
+        "shortName": "能源网络关键节点",
+        "status": "completed"
       },
       {
         "name": "多终端的资产综合信息可视化平台开发",
@@ -251,8 +252,28 @@ window.CV_CONTENT = {
         "period": "2022.03—2024.03",
         "amount": 180,
         "type": "commission",
-        "done": true,
-        "shortName": "资产信息可视化"
+        "shortName": "资产信息可视化",
+        "status": "completed"
+      },
+      {
+        "name": "食品安全多源异构大数据融合技术研究",
+        "source": "中央高校基本科研业务费基地项目",
+        "period": "2018.01—2018.12",
+        "amount": 12,
+        "type": "university",
+        "shortName": "食品安全数据融合",
+        "number": "JD1808",
+        "status": "completed"
+      },
+      {
+        "name": "基于Hadoop和Storm混合框架的食品安全大数据管理与联动分析",
+        "source": "中央高校基本科研业务费基地项目",
+        "period": "2016.01—2016.12（计划）",
+        "amount": 9,
+        "type": "university",
+        "shortName": "食品安全大数据",
+        "number": "JD1608",
+        "status": "completed"
       }
     ],
     "teachingViews": {
@@ -261,13 +282,13 @@ window.CV_CONTENT = {
         "label": "CLASSROOM PRACTICE",
         "image": "assets/chl.png",
         "caption": "学生提交记录分析 · 已完成整学期课堂应用",
-        "body": "在《面向对象程序设计》中开展覆盖104名学生、8个单元的整学期应用。汇集课程任务与编程练习记录，分析学生的学习困难，为课堂追问、作业讲评、变式练习及个别指导提供依据。"
+        "body": "在《面向对象程序设计》中，104名学生完成了8个单元的整学期学习。CHL汇集课程任务和编程练习记录，帮助教师选择课堂追问、设计变式练习和开展个别指导。"
       },
       "fund": {
         "title": "大模型辅助学习的能力诊断与干预",
         "label": "BEIJING NATURAL SCIENCE FOUNDATION",
         "image": "assets/learning-framework.png",
-        "caption": "北京市自然科学基金 · 2026.07—2029.06",
+        "caption": "北京市自然科学基金 L2611055 · 2026.07—2029.06",
         "body": "北京市自然科学基金支持该项研究。以知识、行为与认知三层异质网络组织多源学习记录，研究外部支持不完全可观测时的能力估计与困难定位；结合认知状态转移设计分层干预，并在真实课堂中验证。"
       },
       "trace": {
@@ -282,7 +303,7 @@ window.CV_CONTENT = {
       "2012": {
         "title": "加入北京化工大学，持续从事教学与科研",
         "period": "2012.07至今",
-        "body": "在信息科学与技术学院任教，长期承担《数据结构》《面向对象程序设计》等课程教学，现为副教授、硕士生导师。",
+        "body": "2012年7月起在北京化工大学信息科学与技术学院任教，主讲《数据结构》《面向对象程序设计》等课程。2009年获计算机科学与技术学士学位，2012年获计算机应用技术硕士学位，2021年获控制科学与工程工学博士学位，均毕业于北京化工大学。",
         "label": "careerStart"
       },
       "2015": {
@@ -324,7 +345,7 @@ window.CV_CONTENT = {
       "2026": {
         "title": "图学习、工业智能与学习诊断取得进展",
         "period": "2026",
-        "body": "获北京化工大学教学名师奖。主持北京市自然科学基金及校级教改项目，围绕大模型辅助学习的真实性诊断与认知修复开展研究；《数据结构》智慧课程获批。RT-GCN、CrossRay3D发表，HTP-Net刊载于IEEE Sensors Journal第26卷第22期。获批北京市高等教育学会面上课题及国际教育学院重点教改项目。",
+        "body": "获北京化工大学教学名师奖。主持北京市自然科学基金项目（L2611055），研究大模型辅助编程学习的真实性诊断与干预。获批《数据结构》智慧课程、北京市高等教育学会面上课题及国际教育学院重点教改项目。RT-GCN、CrossRay3D和HTP-Net发表。担任第二届具身智能系统及应用大会具身教育论坛主席，受邀作《GenAI时代下具身智能人才培养的思考》报告。2026年12月起任中国指挥与控制学会具身智能专委会副总干事，任期至2028年11月。",
         "label": "careerPresent"
       }
     },
@@ -340,22 +361,19 @@ window.CV_CONTENT = {
       "menu": "导航",
       "affiliation": "北京化工大学 · 信息科学与技术学院",
       "name": "江志英<span>ZHIYING JIANG</span>",
-      "identity": "副教授 <i></i> 硕士生导师",
-      "focus": "图学习 · 大模型<br>多模态感知与具身智能",
-      "intro": "围绕图学习、大模型与智能体、多模态感知开展研究，主持北京市自然科学基金、国家重点实验室自主科研基金及委托课题10余项，以第一作者或通讯作者发表论文10余篇。教育研究以多层异质图关联知识、行为与认知，关注学习真实性诊断、认知修复与课堂干预。",
+      "identity": "工学博士 · 副高级职称 · <span>硕士生导师</span>",
+      "focus": "图学习 · 大模型与智能体<br>多模态感知 · 教育人工智能",
+      "intro": "我研究多层网络表征、智能体协作与多模态感知。生成式AI能帮学生写出可运行的程序，怎样判断学生是否理解了算法？我让学生解释算法、验证反例，再独立解决变式问题，并用多层异质图分析学习过程，定位认知困难。",
       "researchAction": "研究方向",
       "worksAction": "代表成果",
       "teachingHonor": "北京化工大学教学名师、青年教学名师",
-      "service": "中国指挥与控制学会具身智能专委会常务委员",
+      "service": "中国指挥与控制学会具身智能专委会<span>副总干事</span>",
       "yearsUnit": "年",
       "yearsMetric": "教学与科研工作 · 2012年起",
       "fundUnit": "万元",
-      "totalMetric": "7项项目立项或合同经费 · 2021年以来",
-      "recentMetric": "支配科研经费 · 2023年以来",
-      "papersUnit": "余篇",
-      "papersMetric": "第一作者或通讯作者发表论文",
+      "totalMetric": "主持9项科研项目 · 立项及合同总额",
       "researchTitle": "研究方向",
-      "researchLead": "结构表征、智能推理与多模态感知",
+      "researchLead": "图学习、大模型与智能体、多模态感知、教育人工智能",
       "mapHint": "选择方向，查看研究问题与成果",
       "mapCore1": "建模 · 推断",
       "mapCore2": "实验验证",
@@ -371,8 +389,8 @@ window.CV_CONTENT = {
       "worksLead": "四篇期刊论文 · 一项授权专利",
       "otherPapers": "完整成果列表",
       "viewDoi": "查看论文 DOI",
-      "projectsTitle": "代表性科研项目",
-      "projectsLead": "7项代表项目 · 均为主持",
+      "projectsTitle": "主持科研项目",
+      "projectsLead": "9项 · 4项在研、1项验收中、4项已结题",
       "filterAll": "全部项目",
       "filterFund": "自然科学基金",
       "filterLab": "重点实验室",
@@ -392,24 +410,24 @@ window.CV_CONTENT = {
       "competitionMetric": "指导学生获国家级竞赛一等奖",
       "innovationMetric": "指导国家级大学生创新创业项目",
       "enrolmentsUnit": "人次",
-      "moocMetric": "参与建设的大学计算机基础慕课选课量",
+      "moocMetric": "参建《大学计算机》慕课 · 13期累计选课",
       "coursesTitle": "课程与教材建设",
       "course1": "本科核心课程：数据结构、面向对象程序设计。",
       "course2": "本科课程：C语言程序设计（含英文授课）、移动互联网技术；参与人工智能导论教学。",
-      "course3": "研究生课程：专业英语、学术英语写作。",
-      "course4": "2026年获批《数据结构》本科智慧课程建设，担任课程负责人。",
-      "course5": "独立录制《数据结构实验》全套教程视频，结合CHL、CodeLab与BUCTOJ开展实践教学。",
+      "course3": "研究生课程：专业英语、学术英语读写。",
+      "course4": "负责《数据结构》校级本科智慧课程、课程思政示范课和《移动互联网技术》校级一流本科课程建设。",
+      "course5": "带队研发CHL智慧教学系统、CodeLab编程环境与TRACE教师分析原型。独立录制《数据结构实验》全套教程视频，结合BUCTOJ开展实践教学。",
       "course6": "副主编《大学计算机实验指导》第5版，清华大学出版社，2025。",
       "educationPapers": "教育研究论文",
       "cooperationTitle": "教学成果推广与国际交流",
-      "cooperationBody": "参与欧盟Erasmus+ Global Innovation Teams项目，与6国7所高校开展国际协作和虚拟实习教学研究。项目结题评审获88分，被列为可推广的良好实践。",
-      "summitBody": "担任数字教育与行业伙伴关系研究峰会执行主席，作《中外合作教学模式改革研究》报告。",
+      "cooperationBody": "担任欧盟Erasmus+ Global Innovation Teams（GIT）项目北化方负责人。项目覆盖6国7校，北京化工大学是唯一中方高校。结题评审获88分，获评Good Practice。与爱尔兰都柏林理工大学共建定制慕课和联合课堂。",
+      "summitBody": "2023年担任首届国际数字教育与行业伙伴关系研究峰会执行主席。2026年为阿塞拜疆高校教师主讲全英文AI教学改革工作坊。",
       "journeyTitle": "教学与科研工作履历",
       "journeyLead": "2012年至今 · 北京化工大学",
       "honorsTitle": "主要荣誉与奖励",
       "honor7": "北京化工大学教学名师奖",
       "honor1": "北京化工大学青年教学名师奖",
-      "honor2": "北京市高等教育教学成果奖二等奖 <small>第8/10完成人</small>",
+      "honor2": "北京市高等教育教学成果奖二等奖 <small>核心骨干</small>",
       "honor3": "北京高校青年教师教学基本功比赛工科类A组三等奖",
       "honor4": "北京化工大学优秀青年主讲教师",
       "honor5": "北京化工大学青教赛一等奖 <small>最佳现场展示奖、最受学生欢迎奖</small>",
@@ -417,10 +435,10 @@ window.CV_CONTENT = {
       "contactTitle": "学术交流与合作",
       "schoolLink": "学院个人主页",
       "footerName": "江志英 · 科研与教学",
-      "updated": "更新于2026年12月1日",
+      "updated": "更新于2026年12月29日",
       "top": "返回顶部",
       "title": "江志英 · 科研与教学",
-      "description": "江志英，北京化工大学副教授、硕士生导师。研究图学习、大模型与智能体、多模态感知与具身智能，并将科研方法用于教育人工智能研究。",
+      "description": "江志英，北京化工大学信息科学与技术学院教师、工学博士、硕士生导师。研究图学习、大模型与智能体、多模态感知和教育人工智能。",
       "navigation": "主导航",
       "language": "语言切换",
       "portraitAlt": "江志英人像",
@@ -466,7 +484,7 @@ window.CV_CONTENT = {
       "publicationCount": "项成果",
       "schoolUrl": "https://cist.buct.edu.cn/_s11/2026/0603/c15683a220265/page.psp",
       "teachingQuestion": "学生完成了任务，是否意味着真正理解？",
-      "teachingBrief": "长期主讲《数据结构》《面向对象程序设计》，持续开展课程建设与教学改革。针对生成式AI辅助下任务表现难以反映真实能力的问题，以多层异质图关联知识、行为与认知，研究学习诊断、认知修复和教学干预，并通过CHL课堂实践与独立测验检验方法。",
+      "teachingBrief": "我在《数据结构》和《面向对象程序设计》中实践认知启发闭环（CHL）教学模式。学生先解释算法，再构造反例检验思路，最后独立解决变式问题。教师结合这些过程记录和独立测验，判断学生在哪一步遇到困难。",
       "workDetails": "方法与实验",
       "previousWork": "上一项成果",
       "nextWork": "下一项成果",
@@ -478,10 +496,10 @@ window.CV_CONTENT = {
       "patentLayer2": "表征学习",
       "patentLayer3": "鲁棒性分析",
       "openPublications": "查看完整成果",
-      "libraryDescription": "{publications}篇期刊与会议论文 · {patents}项授权发明专利",
+      "libraryDescription": "{publications}篇论文 · {patents}项发明专利",
       "librarySearch": "检索成果",
       "librarySearchPlaceholder": "题名、作者、期刊、DOI或专利号",
-      "libraryYear": "发表 / 授权年份",
+      "libraryYear": "成果年份",
       "libraryStatus": "成果状态",
       "allStatuses": "全部状态",
       "allYears": "所有年份",
@@ -493,8 +511,8 @@ window.CV_CONTENT = {
       "projectPeriod": "项目周期",
       "projectSource": "项目来源",
       "projectFunding": "立项或合同经费",
-      "recentFunding": "2023年以来支配科研经费",
-      "allFunding": "所列7项立项或合同经费",
+      "recentFunding": "近三年个人科研到款",
+      "allFunding": "9项科研项目立项及合同总额",
       "selectedFunding": "当前筛选合计",
       "projectDetails": "项目详情",
       "stepChl": "课堂应用",
@@ -522,7 +540,7 @@ window.CV_CONTENT = {
       "yearLabel": "年",
       "viewResearch": "研究介绍",
       "educationProjectsTitle": "教学改革与教育研究项目",
-      "educationProjectsLead": "主持北京市高等教育学会面上课题、国际教育重点教改、教育部产学合作协同育人及校级教改项目，参与欧盟Erasmus+及北京市教委教学改革项目。校级课程建设4项合并列示。",
+      "educationProjectsLead": "主持北京市高等教育学会面上课题、国际教育学院重点教改、教育部产学合作协同育人及校级教改项目。担任欧盟Erasmus+ GIT项目北化方负责人，参与北京市教委教改项目。4项校级课程建设合并列示。",
       "educationProjectsGroup": "按项目类型筛选",
       "educationProjectsReform": "教学改革",
       "educationProjectFramework": "查看研究框架",
@@ -549,14 +567,23 @@ window.CV_CONTENT = {
       "textbookSource": "出版社图书详情",
       "labBookCaption": "《大学计算机实验指导（第5版）》封面",
       "correspondingAuthor": "通讯作者",
-      "publicationsPatents": "授权专利",
+      "publicationsPatents": "发明专利",
       "firstAuthor": "第一作者",
       "firstInventor": "第一发明人",
       "libraryPublished": "已发表论文",
       "libraryAccepted": "已录用论文",
-      "libraryPatents": "授权发明专利",
+      "libraryPatents": "已授权发明专利",
       "expandProjects": "展开",
-      "collapseProjects": "收起"
+      "collapseProjects": "收起",
+      "filterUniversity": "校内科研",
+      "underReview": "结题验收中",
+      "ongoing": "在研",
+      "honor8": "CICC具身智能教育创新奖 <small>第一完成人</small>",
+      "honor9": "中国指挥与控制学会具身智能专委会年度优秀委员",
+      "honor10": "北京化工大学优秀教育工作者",
+      "notice": "已获授权通知",
+      "fourthInventor": "第四发明人",
+      "coAuthor": "合作作者"
     },
     "featuredWorkIds": [
       "rtgcn",
@@ -571,8 +598,8 @@ window.CV_CONTENT = {
         "group": "reform",
         "title": "Global Innovation Teams（GIT）",
         "source": "欧盟Erasmus+",
-        "period": "2021.11—2023.10",
-        "role": "参与（第5）",
+        "period": "2022.01—2024.01",
+        "role": "北化方负责人",
         "totalFunding": 207,
         "personalFunding": 15,
         "shortName": "GIT国际教改",
@@ -769,7 +796,7 @@ window.CV_CONTENT = {
       "agents": {
         "number": "02",
         "title": "Large Language Models and Agents",
-        "body": "My research addresses knowledge enhancement, task planning and tool use for complex domain-specific tasks. Collaboration among planning, tool-execution and reflection agents is used to improve multi-step reasoning and tool selection.",
+        "body": "I study how language models retain temporal context in long conversations and use chemical engineering knowledge to plan tasks and coordinate tools. In CoReaAgents, planning, execution and reflection agents collaborate on multi-step reasoning.",
         "tags": [
           "Knowledge enhancement & RAG",
           "Multi-agent collaboration",
@@ -941,8 +968,9 @@ window.CV_CONTENT = {
         "period": "2026.07—2029.06",
         "amount": 30,
         "type": "fund",
-        "done": false,
-        "shortName": "Learning diagnosis"
+        "shortName": "Learning diagnosis",
+        "number": "L2611055",
+        "status": "ongoing"
       },
       {
         "name": "Engineering Modules and Models for Domain-Specific Big Data",
@@ -950,8 +978,8 @@ window.CV_CONTENT = {
         "period": "2023.01—2026.12",
         "amount": 201.5,
         "type": "commission",
-        "done": false,
-        "shortName": "Domain data engineering"
+        "shortName": "Domain data engineering",
+        "status": "ongoing"
       },
       {
         "name": "Knowledge Enhancement and Complex-Task Tool Use for Large Models in Chemical Engineering",
@@ -959,8 +987,8 @@ window.CV_CONTENT = {
         "period": "2026.09—2027.02",
         "amount": 78.45,
         "type": "commission",
-        "done": false,
-        "shortName": "Chemical-domain LLMs"
+        "shortName": "Chemical-domain LLMs",
+        "status": "ongoing"
       },
       {
         "name": "Data Collection and Processing for Representative Validation Scenarios",
@@ -968,8 +996,8 @@ window.CV_CONTENT = {
         "period": "2025.12—2027.12",
         "amount": 93.5,
         "type": "commission",
-        "done": false,
-        "shortName": "Scenario data processing"
+        "shortName": "Scenario data processing",
+        "status": "ongoing"
       },
       {
         "name": "Marine Environmental Data Visualisation and Preprocessing",
@@ -977,8 +1005,8 @@ window.CV_CONTENT = {
         "period": "2024.09—2026.09",
         "amount": 80,
         "type": "commission",
-        "done": false,
-        "shortName": "Marine environmental data"
+        "shortName": "Marine environmental data",
+        "status": "underReview"
       },
       {
         "name": "Identification and Analysis of Key Nodes in Energy Networks",
@@ -986,8 +1014,8 @@ window.CV_CONTENT = {
         "period": "2024.08—2025.08",
         "amount": 30,
         "type": "lab",
-        "done": true,
-        "shortName": "Energy network analysis"
+        "shortName": "Energy network analysis",
+        "status": "completed"
       },
       {
         "name": "Multi-Terminal Platform for Integrated Asset Information Visualisation",
@@ -995,8 +1023,28 @@ window.CV_CONTENT = {
         "period": "2022.03—2024.03",
         "amount": 180,
         "type": "commission",
-        "done": true,
-        "shortName": "Asset information platform"
+        "shortName": "Asset information platform",
+        "status": "completed"
+      },
+      {
+        "name": "Fusion of Heterogeneous Food Safety Data from Multiple Sources",
+        "source": "Fundamental Research Funds for the Central Universities",
+        "period": "2018.01—2018.12",
+        "amount": 12,
+        "type": "university",
+        "shortName": "Food safety data fusion",
+        "number": "JD1808",
+        "status": "completed"
+      },
+      {
+        "name": "Food Safety Data Management and Integrated Analysis with Hadoop and Storm",
+        "source": "Fundamental Research Funds for the Central Universities",
+        "period": "2016.01–2016.12 (planned)",
+        "amount": 9,
+        "type": "university",
+        "shortName": "Food safety big data",
+        "number": "JD1608",
+        "status": "completed"
       }
     ],
     "teachingViews": {
@@ -1005,13 +1053,13 @@ window.CV_CONTENT = {
         "label": "CLASSROOM PRACTICE",
         "image": "assets/chl.png",
         "caption": "Student submission analysis · Full-semester classroom use",
-        "body": "CHL was used throughout an Object-Oriented Programming course with 104 students across eight units. Course tasks and programming records were analysed to identify learning difficulties and inform classroom questioning, assignment feedback, transfer exercises and individual guidance."
+        "body": "In Object-Oriented Programming, 104 students used CHL across eight units over a full semester. Teachers drew on task and programming records to plan follow-up questions, design variations on exercises and guide individual students."
       },
       "fund": {
         "title": "Diagnosing Capabilities in LLM-Assisted Learning",
         "label": "BEIJING NATURAL SCIENCE FOUNDATION",
         "image": "assets/learning-framework.png",
-        "caption": "Beijing Natural Science Foundation · July 2026–June 2029",
+        "caption": "Beijing Natural Science Foundation L2611055 · July 2026–June 2029",
         "body": "This funded project organises learning records through three heterogeneous network layers: knowledge, behaviour and cognition. It investigates capability estimation and difficulty diagnosis when external assistance is partly unobserved, with cognitive-state transitions informing targeted interventions and validation in real classrooms."
       },
       "trace": {
@@ -1026,7 +1074,7 @@ window.CV_CONTENT = {
       "2012": {
         "title": "Joined BUCT in teaching and research",
         "period": "July 2012–present",
-        "body": "Joined the College of Information Science and Technology. I teach Data Structures and Object-Oriented Programming and am now an Associate Professor and master’s supervisor.",
+        "body": "I joined the College of Information Science and Technology at BUCT in July 2012. I teach Data Structures and Object-Oriented Programming. I earned all three degrees at BUCT, a bachelor’s in computer science and technology in 2009, a master’s in computer application technology in 2012 and a PhD in control science and engineering in 2021.",
         "label": "careerStart"
       },
       "2015": {
@@ -1068,13 +1116,13 @@ window.CV_CONTENT = {
       "2026": {
         "title": "Progress in graph learning, industrial AI and learning diagnosis",
         "period": "2026",
-        "body": "Received the BUCT Distinguished Teacher Award. Began leading a Beijing Natural Science Foundation project on authentic learning diagnosis and a BUCT teaching reform project on cognitive repair in programming courses. The Data Structures smart-course project was approved. RT-GCN and CrossRay3D were published; HTP-Net appeared in volume 26, issue 22 of IEEE Sensors Journal. A Beijing Higher Education Association general project and a key teaching reform project at the BUCT School of International Education were approved.",
+        "body": "I received the BUCT Distinguished Teacher Award and began leading Beijing Natural Science Foundation project L2611055 on assessing and supporting learning in AI-assisted programming. I also secured approval for the Data Structures smart course and teaching projects from the Beijing Higher Education Association and BUCT’s School of International Education. RT-GCN, CrossRay3D and HTP-Net were published. I chaired the Embodied Education Forum at the Second Conference on Embodied Intelligence Systems and Applications and delivered an invited talk on training students in embodied intelligence in the age of generative AI. My term as Deputy Secretary-General of the CICC Embodied Intelligence Committee runs from December 2026 to November 2028.",
         "label": "careerPresent"
       }
     },
     "ui": {
       "title": "Zhiying Jiang · Research & Teaching",
-      "description": "Zhiying Jiang, Associate Professor at Beijing University of Chemical Technology. Research in graph learning, large language models, multimodal perception, embodied intelligence and AI in education.",
+      "description": "Zhiying Jiang, PhD, faculty member and master’s supervisor at Beijing University of Chemical Technology. Research in graph learning, LLMs and agents, multimodal perception and AI in education.",
       "skip": "Skip to content",
       "brand": "Zhiying Jiang <small>北京化工大学 · BUCT</small>",
       "navigation": "Main navigation",
@@ -1088,9 +1136,9 @@ window.CV_CONTENT = {
       "navContact": "Contact",
       "affiliation": "College of Information Science and Technology<br>Beijing University of Chemical Technology",
       "name": "Zhiying Jiang<span lang=\"zh-CN\">江志英</span>",
-      "identity": "Associate Professor <i></i> Master’s Supervisor",
-      "focus": "Graph Learning · Large Language Models<br>Multimodal Perception & Embodied Intelligence",
-      "intro": "I study graph learning, large language models and agents, and multimodal perception. I have led over ten grants and commissioned projects, including support from the Beijing Natural Science Foundation and State Key Laboratories, and published over ten papers as first or corresponding author. My AI-in-education research links knowledge, behaviour and cognition through multilayer heterogeneous graphs to study authentic learning, cognitive repair and classroom intervention.",
+      "identity": "PhD in Engineering · Master’s Supervisor <i></i> Associate senior professional title",
+      "focus": "Graph Learning · LLMs and Agents<br>Multimodal Perception · AI in Education",
+      "intro": "I study multilayer networks, large language models and agents, and multimodal perception. When AI helps students write working code, how can we tell whether they understand the algorithm? In my programming courses, students explain algorithms, test counterexamples and solve variants independently. I use multilayer heterogeneous graphs to analyse these records and design targeted teaching interventions.",
       "researchAction": "Research areas",
       "worksAction": "Selected work",
       "portraitAlt": "Portrait of Zhiying Jiang",
@@ -1103,16 +1151,13 @@ window.CV_CONTENT = {
       "readMore": "Read more",
       "readLess": "Show less",
       "teachingHonor": "BUCT Distinguished Teacher and Young Distinguished Teacher",
-      "service": "Standing Committee Member<br>Embodied Intelligence Committee<br>Chinese Institute of Command and Control",
+      "service": "Deputy Secretary-General<br>Embodied Intelligence Committee<br>Chinese Institute of Command and Control",
       "yearsUnit": "years",
       "yearsMetric": "Teaching and research at BUCT since 2012",
       "fundUnit": "×10⁴ CNY",
-      "totalMetric": "Approved or contracted funding for 7 projects since 2021",
-      "recentMetric": "Research funding under management since 2023",
-      "papersUnit": "+ papers",
-      "papersMetric": "Published as first or corresponding author",
+      "totalMetric": "Approved or contracted funding for 9 projects as principal investigator",
       "researchTitle": "Research Areas",
-      "researchLead": "Structural representation, reasoning and multimodal perception",
+      "researchLead": "Graph learning, LLMs and agents, multimodal perception and AI in education",
       "mapHint": "Select an area to explore its questions and related work",
       "mapAria": "Interactive research areas",
       "mapCore1": "Model · Infer",
@@ -1130,8 +1175,8 @@ window.CV_CONTENT = {
       "worksLead": "Four journal papers · One granted patent",
       "otherPapers": "Full Research Output List",
       "viewDoi": "View DOI",
-      "projectsTitle": "Selected Research Projects",
-      "projectsLead": "7 selected projects · Principal investigator",
+      "projectsTitle": "Research Projects as Principal Investigator",
+      "projectsLead": "9 projects · 4 ongoing, 1 under review, 4 completed",
       "projectGroup": "Filter projects by funding source",
       "filterAll": "All projects",
       "filterFund": "Natural Science Foundation",
@@ -1153,18 +1198,18 @@ window.CV_CONTENT = {
       "enrolmentsUnit": "enrolments",
       "competitionMetric": "National first prizes won by supervised students",
       "innovationMetric": "National undergraduate innovation projects supervised",
-      "moocMetric": "Enrolments in the Fundamentals of Computing MOOC I co-developed",
+      "moocMetric": "Enrolments across 13 runs of the University Computing MOOC I co-developed",
       "coursesTitle": "Course and Textbook Development",
       "course1": "Core undergraduate courses: Data Structures and Object-Oriented Programming.",
       "course2": "Other undergraduate teaching: C Programming, including English-medium classes, and Mobile Internet Technology; contributions to Introduction to Artificial Intelligence.",
-      "course3": "Postgraduate courses: English for Computer Science and Academic English Writing.",
-      "course4": "The Data Structures smart-course development project was approved in 2026; I serve as course lead.",
-      "course5": "Recorded the complete Data Structures Laboratory tutorial series and use CHL, CodeLab and BUCTOJ in practical teaching.",
+      "course3": "Postgraduate courses: English for Computer Science and Academic English Reading and Writing.",
+      "course4": "Course lead for Data Structures, a university smart course and model course for values education, and for Mobile Internet Technology, a university first-class undergraduate course.",
+      "course5": "I led the development of the CHL teaching system, the CodeLab programming environment and the TRACE prototype for teachers. I recorded the Data Structures Laboratory tutorials and use BUCTOJ for programming practice.",
       "course6": "Associate editor, University Computing Laboratory Guide, 5th edition, Tsinghua University Press, 2025.",
       "educationPapers": "Educational Research Publications",
       "cooperationTitle": "Dissemination and International Exchange",
-      "cooperationBody": "Contributed to the Erasmus+ Global Innovation Teams project, involving seven universities across six countries in international collaboration and virtual internships. Its final assessment scored 88 and identified it as a good practice for dissemination.",
-      "summitBody": "Executive Chair of the research summit on digital education and industry partnerships; presented research on collaborative teaching across countries.",
+      "cooperationBody": "I led BUCT’s work on the Erasmus+ Global Innovation Teams (GIT) project. BUCT was the only Chinese university among seven partners in six countries. The project scored 88 in its final assessment and received a Good Practice rating. We developed a customised MOOC and joint classes with Technological University Dublin.",
+      "summitBody": "In 2023, I served as Executive Chair of the inaugural research summit on digital education and industry partnerships. In 2026, I led an English-language workshop on AI in teaching for university faculty from Azerbaijan.",
       "euCaption": "Erasmus+ final assessment · Good Practice evaluation",
       "summitCaption": "Summit programme · Executive Chair profile",
       "journeyTitle": "Teaching & Research Career",
@@ -1173,7 +1218,7 @@ window.CV_CONTENT = {
       "honorsTitle": "Honours and Awards",
       "honor7": "Distinguished Teacher Award, Beijing University of Chemical Technology",
       "honor1": "Young Distinguished Teacher Award, Beijing University of Chemical Technology",
-      "honor2": "Second Prize, Beijing Higher Education Teaching Achievement Award <small>Contributor 8 of 10</small>",
+      "honor2": "Second Prize, Beijing Higher Education Teaching Achievement Award <small>Core team member</small>",
       "honor3": "Third Prize, Beijing Young University Teachers’ Teaching Competition, Engineering Group A",
       "honor4": "Outstanding Young Lecturer, Beijing University of Chemical Technology",
       "honor5": "First Prize, BUCT Young Teachers’ Teaching Competition <small>Best Live Presentation and Students’ Favourite Teacher</small>",
@@ -1181,7 +1226,7 @@ window.CV_CONTENT = {
       "contactTitle": "Academic Exchange and Collaboration",
       "schoolLink": "University profile",
       "footerName": "Zhiying Jiang · Research & Teaching",
-      "updated": "Updated 1 December 2026",
+      "updated": "Updated 29 December 2026",
       "top": "Back to top",
       "close": "Close details",
       "closeLibrary": "Close research output list",
@@ -1210,7 +1255,7 @@ window.CV_CONTENT = {
       "publicationCount": " outputs",
       "schoolUrl": "https://en-cist.buct.edu.cn/2023/0306/c13314a176314/page.htm",
       "teachingQuestion": "Does completing a task mean a student understands it?",
-      "teachingBrief": "I teach Data Structures and Object-Oriented Programming and undertake curriculum development and teaching reform. My research asks how task performance reflects students’ capabilities when generative AI is available. Multilayer heterogeneous graphs connect knowledge, behaviour and cognition to study learning diagnosis, cognitive repair and instructional intervention, evaluated through CHL classroom practice and independent tests.",
+      "teachingBrief": "In Data Structures and Object-Oriented Programming, I use the CHL teaching model. Students explain an algorithm, construct counterexamples to test their reasoning and solve a variant independently. Teachers use these records and independent assessments to identify where students struggle.",
       "workDetails": "Methods & experiments",
       "previousWork": "Previous work",
       "nextWork": "Next work",
@@ -1222,10 +1267,10 @@ window.CV_CONTENT = {
       "patentLayer2": "Representation",
       "patentLayer3": "Robustness analysis",
       "openPublications": "View all research outputs",
-      "libraryDescription": "{publications} journal and conference papers · {patents} granted invention patents",
+      "libraryDescription": "{publications} papers · {patents} invention patents",
       "librarySearch": "Search outputs",
       "librarySearchPlaceholder": "Title, author, venue, DOI or patent number",
-      "libraryYear": "Publication / grant year",
+      "libraryYear": "Year",
       "libraryStatus": "Output status",
       "allStatuses": "All statuses",
       "allYears": "All years",
@@ -1237,8 +1282,8 @@ window.CV_CONTENT = {
       "projectPeriod": "Project period",
       "projectSource": "Funding source",
       "projectFunding": "Approved or contracted funding",
-      "recentFunding": "Research funding under management since 2023",
-      "allFunding": "Approved or contracted funding for these 7 projects",
+      "recentFunding": "Research funds received for my work over the past three years",
+      "allFunding": "Total approved and contracted funding for 9 projects",
       "selectedFunding": "Filtered total",
       "projectDetails": "Project details",
       "stepChl": "Classroom practice",
@@ -1266,7 +1311,7 @@ window.CV_CONTENT = {
       "yearLabel": "",
       "viewResearch": "Research details",
       "educationProjectsTitle": "Teaching Reform and Educational Research Projects",
-      "educationProjectsLead": "I lead a Beijing Higher Education Association general project, a key international education teaching reform project, and Ministry of Education and BUCT teaching reform projects, and have contributed to Erasmus+ and Beijing Municipal Education Commission projects. Four university-level course development projects are listed together as one entry.",
+      "educationProjectsLead": "I lead teaching projects supported by the Beijing Higher Education Association, the Ministry of Education and BUCT. I led BUCT’s work on Erasmus+ GIT and contributed to a Beijing Municipal Education Commission project. Four university course development projects are grouped together.",
       "educationProjectsGroup": "Filter projects by type",
       "educationProjectsReform": "Teaching reform",
       "educationProjectFramework": "View research framework",
@@ -1293,14 +1338,23 @@ window.CV_CONTENT = {
       "textbookSource": "Publisher details",
       "labBookCaption": "Cover of University Computing Laboratory Guide (5th edition)",
       "correspondingAuthor": "Corresponding author",
-      "publicationsPatents": "Patents",
+      "publicationsPatents": "Invention patents",
       "firstAuthor": "First author",
       "firstInventor": "First inventor",
       "libraryPublished": "Published papers",
       "libraryAccepted": "Accepted papers",
       "libraryPatents": "Granted patents",
       "expandProjects": "Expand",
-      "collapseProjects": "Collapse"
+      "collapseProjects": "Collapse",
+      "filterUniversity": "University research",
+      "underReview": "Under final review",
+      "ongoing": "Ongoing",
+      "honor8": "CICC Award for Innovation in Embodied Intelligence Education <small>Lead contributor</small>",
+      "honor9": "Outstanding Member of the Year, CICC Embodied Intelligence Committee",
+      "honor10": "Outstanding Educator, Beijing University of Chemical Technology",
+      "notice": "Grant notice received",
+      "fourthInventor": "Fourth inventor",
+      "coAuthor": "Co-author"
     },
     "featuredWorkIds": [
       "rtgcn",
@@ -1315,8 +1369,8 @@ window.CV_CONTENT = {
         "group": "reform",
         "title": "Global Innovation Teams (GIT)",
         "source": "European Union · Erasmus+",
-        "period": "2021.11–2023.10",
-        "role": "Participant (5th)",
+        "period": "2022.01–2024.01",
+        "role": "Principal investigator at BUCT",
         "totalFunding": 207,
         "personalFunding": 15,
         "shortName": "GIT collaboration",
@@ -1495,7 +1549,8 @@ window.CV_PUBLICATIONS = [
     "id": "rtgcn",
     "workId": "rtgcn",
     "year": 2027,
-    "category": "research"
+    "category": "research",
+    "roleKey": "firstAuthor"
   },
   {
     "id": "sensors",
@@ -1513,13 +1568,33 @@ window.CV_PUBLICATIONS = [
     "roleKey": "correspondingAuthor"
   },
   {
+    "id": "yac2026",
+    "year": 2026,
+    "category": "research",
+    "status": "published",
+    "roleKey": "firstAuthor",
+    "citation": "JIANG Z, SONG C. Research on Document-Level Multi-Event Methods[C]//2026 41st Youth Academic Annual Conference of Chinese Association of Automation (YAC). IEEE, 2026: 2014–2019.",
+    "doi": "10.1109/YAC71005.2026.11615712"
+  },
+  {
+    "id": "chronomem2026",
+    "year": 2026,
+    "category": "research",
+    "status": "accepted",
+    "roleKey": "firstAuthor",
+    "citation": "江志英, 匡晴波, 刘晔宁, 刘宏娟, 韩众和. 面向长期对话问答的时序锚定记忆方法[J]. 计算机工程与应用, 2026（已录用）.",
+    "titleEn": "ChronoMem: Temporally Anchored Memory for Long-Conversation Question Answering",
+    "doi": ""
+  },
+  {
     "id": "event-augmentation2026",
     "year": 2026,
     "category": "research",
     "status": "accepted",
-    "citation": "江志英, 刘明赫, 宋晨炜, 王嘉薪, 韩众和, 刘宏娟. 面向事件抽取的反馈闭环数据增强方法[J]. 计算机工程与设计, 2026（已录用，拟于2027年1月刊发）.",
+    "citation": "江志英, 刘明赫, 宋晨炜, 王嘉薪, 韩众和, 刘宏娟. 面向事件抽取的反馈闭环数据增强方法[J]. 计算机工程与设计, 2026（已录用）.",
     "doi": "",
-    "titleEn": "A Feedback Closed-Loop Data Augmentation Method for Event Extraction"
+    "titleEn": "A Feedback Closed-Loop Data Augmentation Method for Event Extraction",
+    "roleKey": "firstAuthor"
   },
   {
     "id": "chl2026",
@@ -1528,7 +1603,8 @@ window.CV_PUBLICATIONS = [
     "status": "accepted",
     "citation": "江志英, 刘晔宁, 卢罡, 贺彦林. 生成式AI环境下数据结构CHL教学实践[J]. 计算机教育（已录用）.",
     "doi": "",
-    "titleEn": "CHL Teaching Practice for Data Structures with Generative AI"
+    "titleEn": "CHL Teaching Practice for Data Structures with Generative AI",
+    "roleKey": "firstAuthor"
   },
   {
     "id": "repair2026",
@@ -1537,7 +1613,8 @@ window.CV_PUBLICATIONS = [
     "status": "accepted",
     "citation": "江志英, 刘晔宁, 谷伟伟. 新工科视域下认知结构断裂的修复机理与实践分析——以《数据结构》课程为例[J]. 北京化工大学学报（社会科学版）（已录用）.",
     "doi": "",
-    "titleEn": "Mechanisms and Practice of Cognitive-Structure Repair in Data Structures"
+    "titleEn": "Mechanisms and Practice of Cognitive-Structure Repair in Data Structures",
+    "roleKey": "firstAuthor"
   },
   {
     "id": "rose2026",
@@ -1553,7 +1630,7 @@ window.CV_PUBLICATIONS = [
     "year": 2026,
     "category": "research",
     "status": "accepted",
-    "citation": "GU W W, OUYANG C, GU W Y, CHEN L, JIANG Z. Retrieval-Augmented and Constrained Generation for Translating Chinese Public Signs into English[C]//2026 6th International Conference on Computer and Communication Engineering (CCCE 2026). Milan, Italy, 2026. Accepted for publication and oral presentation.",
+    "citation": "GU W W, OUYANG C, GU W Y, CHEN L, JIANG Z. Retrieval-Augmented and Constrained Generation for Translating Chinese Public Signs into English[C]//2026 6th International Conference on Computer and Communication Engineering (CCCE 2026). 2026. Accepted for publication in Communications in Computer and Information Science, Vol. 3282.",
     "doi": "",
     "roleKey": "correspondingAuthor"
   },
@@ -1570,7 +1647,8 @@ window.CV_PUBLICATIONS = [
     "category": "research",
     "status": "published",
     "citation": "JIANG Z, ZHANG Z, JI G, LI F. Food Safety News Summarization Paradigm Based On Large Language Models And RAG[C]//2025 IEEE 14th Data Driven Control and Learning Systems (DDCLS). Wuxi: IEEE, 2025: 1681–1686.",
-    "doi": "10.1109/DDCLS66240.2025.11065829"
+    "doi": "10.1109/DDCLS66240.2025.11065829",
+    "roleKey": "firstAuthor"
   },
   {
     "id": "reaco2025",
@@ -1578,7 +1656,18 @@ window.CV_PUBLICATIONS = [
     "category": "research",
     "status": "published",
     "citation": "江志英, 黄震宇, 宋晨炜, 张泽宇, 韩众和, 谷伟伟, 龚启航, 刘思叶, 赵妍. 基于思维代码的大语言模型多工具协调调用提示方法[J]. 北京化工大学学报（自然科学版）, 2025, 52(3): 105–113.",
-    "doi": "10.13543/j.bhxbzr.2025.03.011"
+    "doi": "10.13543/j.bhxbzr.2025.03.011",
+    "roleKey": "firstAuthor"
+  },
+  {
+    "id": "oop2025",
+    "year": 2025,
+    "category": "education",
+    "status": "published",
+    "roleKey": "firstAuthor",
+    "citation": "江志英, 冀港, 谷伟伟. 新工科背景下生成式AI赋能教学模式探索——以面向对象程序设计课程为例[J]. 教育理论与研究, 2025, 3(40): 128–130.",
+    "doi": "10.61369/ETR.2025400050",
+    "titleEn": "Generative AI in Object-Oriented Programming for New Engineering Education"
   },
   {
     "id": "mooc2023",
@@ -1587,7 +1676,8 @@ window.CV_PUBLICATIONS = [
     "status": "published",
     "citation": "江志英, 王嘉薪, 卢罡, DOYLE P, GILLESPIE B. 基于定制MOOC与中外联合课堂的混合教学模式探究[J]. 计算机教育, 2023(10): 112–116.",
     "doi": "10.16512/j.cnki.jsjjy.2023.10.040",
-    "titleEn": "Blended Teaching with Customised MOOCs and Joint International Classes"
+    "titleEn": "Blended Teaching with Customised MOOCs and Joint International Classes",
+    "roleKey": "firstAuthor"
   },
   {
     "id": "food-risk2023",
@@ -1605,7 +1695,8 @@ window.CV_PUBLICATIONS = [
     "status": "published",
     "citation": "GILLESPIE B, DOYLE P, JIANG Z, HUMBLE D. Sustainable international engagement using a partner co-hosted teaching model[J]. Irish Journal of Academic Practice, 2022, 10(1): Article 13.",
     "doi": "10.21427/as8x-eq43",
-    "titleEn": "Sustainable International Engagement through Co-hosted Teaching"
+    "titleEn": "Sustainable International Engagement through Co-hosted Teaching",
+    "roleKey": "coAuthor"
   },
   {
     "id": "ahp-lstm2021",
@@ -1625,6 +1716,16 @@ window.CV_PUBLICATIONS = [
     "roleKey": "firstAuthor",
     "citation": "JIANG Z, GAO B, HE Y, HAN Y M, DOYLE P, ZHU Q. Text Classification Using Novel Term Weighting Scheme-Based Improved TF-IDF for Internet Media Reports[J]. Mathematical Problems in Engineering, 2021, 2021: Article 6619088, 30 pages.",
     "doi": "10.1155/2021/6619088"
+  },
+  {
+    "id": "blended2020",
+    "year": 2020,
+    "category": "education",
+    "status": "published",
+    "roleKey": "firstAuthor",
+    "citation": "江志英, 石雯雯, 史晟辉, 彭四伟. 基于在线教育平台的混合教学模式研究——以《数据结构》课程改革为例[J]. 科教导刊（电子版）, 2020(35): 134–135.",
+    "doi": "",
+    "titleEn": "Blended Learning on an Online Education Platform: A Case Study of Data Structures"
   },
   {
     "id": "term-weighting2020",
@@ -1650,7 +1751,8 @@ window.CV_PUBLICATIONS = [
     "category": "research",
     "status": "published",
     "citation": "ZHANG X, ZHU Q, JIANG Z Y, HE Y, XU Y. A novel ensemble model using PLSR integrated with multiple activation functions based ELM: Applications to soft sensor development[J]. Chemometrics and Intelligent Laboratory Systems, 2018, 183: 147–157.",
-    "doi": "10.1016/j.chemolab.2018.10.016"
+    "doi": "10.1016/j.chemolab.2018.10.016",
+    "roleKey": "coAuthor"
   }
 ];
 
@@ -1662,6 +1764,26 @@ window.CV_PATENTS = [
     "category": "patent",
     "status": "granted",
     "roleKey": "firstInventor"
+  },
+  {
+    "id": "teaching-patent2026",
+    "year": 2026,
+    "category": "patent",
+    "status": "notice",
+    "roleKey": "firstInventor",
+    "citation": "江志英, 刘晔宁, 李芳, 匡晴波, 代英. 基于大语言模型与知识图谱的启发式教学系统构建方法：中国，CN122047402A[P]. 2026年12月收到授权通知。",
+    "titleEn": "Building a Heuristic Teaching System with Large Language Models and Knowledge Graphs",
+    "doi": ""
+  },
+  {
+    "id": "environment-patent2026",
+    "year": 2026,
+    "category": "patent",
+    "status": "granted",
+    "roleKey": "fourthInventor",
+    "citation": "一种环境要素信息嵌入的异质网络关键节点挖掘方法：中国，CN120372559B[P]. 2026-06-26.",
+    "titleEn": "Key Node Discovery in Heterogeneous Networks with Embedded Environmental Information",
+    "doi": ""
   },
   {
     "id": "storm-patent2021",
